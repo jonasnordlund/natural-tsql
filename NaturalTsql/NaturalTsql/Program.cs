@@ -148,7 +148,7 @@ class Program
         using var httpClient = new HttpClient();
         httpClient.BaseAddress = new Uri("https://openrouter.ai/api/v1/");
         httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
-        httpClient.DefaultRequestHeaders.Add("HTTP-Referer", "https://github.com/dotnet/sql-translator-cli");
+        httpClient.DefaultRequestHeaders.Add("HTTP-Referer", "https://github.com/jonasnordlund/natural-tsql");
 
         var systemPrompt = new StringBuilder();
         systemPrompt.AppendLine("You are an expert T-SQL translation engine for SQL Server.");
